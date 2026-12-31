@@ -1,9 +1,9 @@
 ## Hi I'm Ninson 👋
 
-- Full Stack Developer | IT & Application Support | CI/CD and Deployment
+- Software Engineer | Full Stack Development | Implementation & API Integration | IT & Application Support
 - Bachelor of Computer Applications (BCA), 2021–2024 batch
-- Building business applications, websites and e-commerce experiences
-- Open to Full Stack, IT Support and Junior DevOps opportunities
+- Building business applications, websites, e-commerce experiences and operational tools
+- Open to associate Forward Deployed Engineering (FDE), implementation and integration, full-stack development, and technical operations roles in the UAE
 - [Explore my portfolio](https://ninson-dobiyas.vercel.app/)
 
 
